@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "Bash(dir C:\\\\Users\\\\yoonbang\\\\claude-nextjs-starters\\\\my-app *)",
+      "Bash(npx shadcn@latest add input textarea label checkbox switch select radio-group card badge avatar separator skeleton progress alert --yes)",
+      "Bash(npx shadcn@latest add tooltip popover dropdown-menu scroll-area dialog alert-dialog sheet collapsible accordion tabs --yes)",
+      "Bash(npx shadcn@latest add table form command breadcrumb pagination sonner --yes)",
+      "Bash(npx shadcn@latest add form --yes)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const keys = Object.keys\\(l\\).filter\\(k => k.toLowerCase\\(\\).includes\\('git'\\) || k.toLowerCase\\(\\).includes\\('github'\\) || k.toLowerCase\\(\\).includes\\('twitter'\\) || k.toLowerCase\\(\\).includes\\('social'\\)\\); console.log\\(keys.join\\('\\\\n'\\)\\)\")",
+      "Bash(Start-Sleep -Seconds 5)",
+      "Bash(Get-Content \"C:\\\\Users\\\\yoonbang\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-yoonbang-claude-nextjs-starters-my-app\\\\6454b28c-c8cb-4e27-99e2-5041c6ba342d\\\\tasks\\\\blexzpn8m.output\" -Tail 20)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_tabs",
+      "Bash(npx next *)",
+      "Bash(netstat -ano)",
+      "Bash(findstr \":3000\")",
+      "mcp__playwright__browser_close",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_console_messages",
+      "Bash(git add *)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "playwright"
+  ]
+}
